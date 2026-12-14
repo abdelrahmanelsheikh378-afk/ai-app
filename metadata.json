@@ -1,0 +1,6 @@
+{
+  "name": "Discovery AI",
+  "description": "Fast, accurate AI assistant powered by Gemini with multimodal chat and an About Us section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Discovery AI</string>
+    <string name="new_chat">محادثة جديدة</string>
+    <string name="about_us">من نحن</string>
+    <string name="menu_cd">فتح القائمة</string>
+    <string name="back_cd">رجوع</string>
+    <string name="send_cd">إرسال</string>
+    <string name="stop_cd">إيقاف</string>
+    <string name="attach_image_cd">إرفاق صورة</string>
+    <string name="remove_image_cd">إزالة الصورة</string>
+    <string name="copy_cd">نسخ</string>
+    <string name="delete_chat_cd">حذف المحادثة</string>
+    <string name="regenerate_cd">إعادة التوليد</string>
+    <string name="developer_name">Abd El Rahman El Sheikh</string>
+    <string name="developer_phone">01093149804</string>
+</resources>
